@@ -1,0 +1,8 @@
+{
+  "name": "MockUSDT",
+  "symbol": "MUSDT",
+  "description": "Mock USDT on TON testnet",
+  "decimals": 9,
+  "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fdepositphotos.com%2Fvectors%2Fbitcoin-card.html&psig=AOvVaw1GVEQjAvDRRb0y6gu9tZKK&ust=1763654689948000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNDdsOzL_pADFQAAAAAdAAAAABAL",
+  "amount_style": "n"
+}
